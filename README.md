@@ -14,6 +14,6 @@
 ## 🛠️ 技术栈
 - **引擎**: Godot 4.x (或 Three.js 原型)
 - **美术/渲染**: Blender (Cycles)
-- **AI 辅助**: Antigravity / Codex / Croli (多 Agent 编排)
+- **AI 辅助**: Antigravity / Codex / OpenCode (多 Agent 编排)
 - **版本控制**: Git (按模块独立拆仓)# Automatic Goggles - 核心研发仓库
 
